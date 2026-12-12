@@ -27,4 +27,6 @@
 * Personal development, lifelong learning, and improving communication skills.
 
 # Contact Info
-* 
+* Email: Your Email
+* Location: Chiang Mai, Thailand
+* LinkedIn: Your LinkedIn Profile 
