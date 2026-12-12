@@ -26,5 +26,6 @@
 * Personal development, lifelong learning, and improving communication skills.
 
 # Contact Info
-* [Web Page](nuu.github.io)
-* 
+* Email: Your Email
+* Location: Chiang Mai, Thailand
+* LinkedIn: Your LinkedIn Profile
